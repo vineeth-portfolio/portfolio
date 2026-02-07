@@ -1,0 +1,291 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+/* BODY */
+
+body{
+    background:linear-gradient(135deg,#020617,#020617,#0f172a);
+    color:#f8fafc;
+    min-height:100vh;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+ backdrop-filter: blur(10px);
+    background:rgba(15,23,42,0.8);}
+
+.navbar-brand{
+    color:#38bdf8;
+    font-weight:700;
+}
+
+.navbar a{
+    color:#fff;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+.navbar a:hover{
+    color:#38bdf8;
+}
+
+/* NAVBAR FONT */
+
+nav ul li a{
+    font-family: 'Poppins', sans-serif;
+    font-weight:600;
+    letter-spacing:0.5px;
+    font-size:15px;
+    color:#e5e7eb;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding-top:90px;
+}
+
+
+/* GLASS */
+
+.glass{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(25px);
+    border-radius:20px;
+    padding:50px;
+    width:90%;
+    max-width:1200px;
+    border:1px solid rgba(255,255,255,0.1);
+
+    box-shadow:0 0 40px rgba(56,189,248,0.25);
+}
+
+
+/* TEXT */
+
+.hero h6{
+    color:#38bdf8;
+    letter-spacing:2px;
+}
+
+.hero h1{
+    font-size:48px;
+    font-weight:700;
+}
+
+.hero h1 span{
+    color:#38bdf8;
+}
+
+.hero p{
+    color:#cbd5e1;
+    margin:20px 0;
+}
+
+
+/* BUTTONS */
+
+.buttons a{
+    padding:12px 25px;
+    border-radius:30px;
+    margin-right:15px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.btn-primary{
+    background:#38bdf8;
+    color:#020617;
+}
+
+.btn-primary:hover{
+    background:#0ea5e9;
+}
+
+.btn-outline{
+    border:1px solid #38bdf8;
+    color:#38bdf8;
+}
+
+.btn-outline:hover{
+    background:#38bdf8;
+    color:#020617;
+}
+
+
+/* IMAGE */
+
+.hero-img{
+    width:320px;
+    border-radius:20px;
+    box-shadow:0 0 30px rgba(56,189,248,0.5);
+    transition:0.4s;
+}
+
+.hero-img:hover{
+    transform:scale(1.08);
+}
+
+
+/* CONTENT */
+
+.section{
+    max-width:900px;
+    margin:60px auto;
+    padding:35px;
+
+    background:rgba(255,255,255,0.04);
+    border-radius:16px;
+
+    border:1px solid rgba(56,189,248,0.3);
+
+    box-shadow:
+      0 0 15px rgba(56,189,248,0.15),
+      inset 0 0 10px rgba(56,189,248,0.05);
+
+    opacity:0;
+    transform:translateY(60px);
+    transition:all 0.8s ease;
+}
+
+.section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.section:hover{
+    box-shadow:0 0 30px rgba(56,189,248,0.3);
+}
+
+
+/* HEADINGS */
+
+h2{
+    border-left:4px solid #38bdf8;
+    padding-left:12px;
+    margin-bottom:20px;
+}
+
+
+/* SKILLS */
+
+.skill-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+    gap:12px;
+}
+
+.skill-grid span{
+    background:#020617;
+    padding:8px;
+    border-radius:8px;
+    text-align:center;
+    font-size:14px;
+}
+
+
+/* CARDS */
+
+.card-box{
+    background:rgba(15,23,42,0.7);
+    padding:22px;
+    border-radius:12px;
+    margin-bottom:20px;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    transition:0.3s ease;
+}
+
+.card-box:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 25px rgba(56,189,248,0.2);
+}
+
+
+/* PROJECTS */
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:18px;
+}
+
+.project{
+    background:rgba(15,23,42,0.7);
+    padding:22px;
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    transition:0.3s ease;
+}
+
+.project:hover{
+    transform:translateY(-6px) scale(1.03);
+    box-shadow:0 12px 30px rgba(56,189,248,0.25);
+}
+
+
+/* FOOTER */
+
+footer{
+    background:#020617;
+    text-align:center;
+    padding:15px;
+    color:#cbd5e1;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:34px;
+}
+
+.glass{
+    padding:30px;
+}
+
+}
+
+/* TYPING EFFECT */
+
+#typing{
+    color:#38bdf8;
+    font-weight:700;
+}
+
+.cursor{
+    color:#38bdf8;
+    font-weight:700;
+    animation:blink 1s infinite;
+}
+
+@keyframes blink{
+    0%{opacity:1;}
+    50%{opacity:0;}
+    100%{opacity:1;}
+}
